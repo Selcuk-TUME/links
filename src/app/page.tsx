@@ -77,12 +77,12 @@ interface LinkItem {
 // ===================================================================
 const LINKS: LinkItem[] = [
   {
-    title: "Üyelik Başvuru Formu",
-    url: "https://docs.google.com/forms/d/e/1FAIpQLSeJx0UnQ5TlKlTvnm6l4myq7bxz3Gm96ybTbINIBhqI7Y583w/viewform",
+    title: "Yönetim Başvuru Formu",
+    url: "https://docs.google.com/forms/d/1cp-dZoqport2i1hDkPPxodJBuRQOib-pdBv0YDVkoCg/viewform",
     renderIcon: (cls) => <ClipboardList className={cls} strokeWidth={2} />,
     gradient: "from-emerald-500 to-green-600",
     hoverShadow: "hover:shadow-emerald-500/40",
-    description: "Takımımıza katılmak için başvurun",
+    description: "Yönetim kadromuza katılmak için başvurun",
   },
   {
     title: "Instagram",
